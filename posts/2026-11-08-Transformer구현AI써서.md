@@ -1,7 +1,7 @@
 ---
 title: "Transformer구현(AI써서)"
 date: 2026-11-08
-tags: ["NLP","attention is all you need"]
+tags: ["NLP","attention is all you need","model"]
 velog_url: https://velog.io/@helloboy7917/Transformer%EA%B5%AC%ED%98%84AI%EC%8D%A8%EC%84%9C
 ---
 
