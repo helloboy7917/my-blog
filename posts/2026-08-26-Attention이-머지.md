@@ -1,8 +1,8 @@
 ---
-title: "attention이 머지"
+title: "Attention이 머지"
 date: 2026-08-26
-tags: ["소마고 ai발표자료"]
-velog_url: https://velog.io/@helloboy7917/attention%EC%9D%B4-%EB%A8%B8%EC%A7%80
+tags: ["Attention","NLP","attention is all you need"]
+velog_url: https://velog.io/@helloboy7917/Attention%EC%9D%B4-%EB%A8%B8%EC%A7%80
 ---
 
 친구들과 폰으로 디엠/카톡을 할때 사용하는 키보드위에 나오는 자동완성
