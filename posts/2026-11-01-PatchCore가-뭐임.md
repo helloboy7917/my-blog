@@ -1,7 +1,7 @@
 ---
 title: "PatchCore가 뭐임??"
 date: 2026-11-01
-tags: ["Towards Total Recall in Industrial Anomaly Detection","논문"]
+tags: ["CV","Towards Total Recall in Industrial Anomaly Detection","논문"]
 velog_url: https://velog.io/@helloboy7917/PatchCore%EA%B0%80-%EB%AD%90%EC%9E%84
 ---
 
