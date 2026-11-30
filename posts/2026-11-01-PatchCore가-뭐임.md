@@ -5,6 +5,7 @@ tags: ["CV","Towards Total Recall in Industrial Anomaly Detection","논문"]
 velog_url: https://velog.io/@helloboy7917/PatchCore%EA%B0%80-%EB%AD%90%EC%9E%84
 ---
 
+![](images/2026-11-01-PatchCore%EA%B0%80-%EB%AD%90%EC%9E%84/1.png)
 이번에 환경지킴이 앱 프로젝트를 진행하면서 청소구역사진을 입력받아서 쓰레기가 있는지 검수하는 모델을 만들게 되었는데, 이 모델을 만드는 데 적합한 구조를 찾다가 PatchCore라는 모델을 알게 되었다.
 
 Towards Total Recall in Industrial Anomaly Detection라는 논문을 PatchCore 논문이라고 부르기도 하는데 이 논문을 분석하면서 patchCore에 대해 정리해 보도록 하겠다.
