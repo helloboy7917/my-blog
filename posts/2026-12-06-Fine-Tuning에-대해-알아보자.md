@@ -5,6 +5,7 @@ tags: ["Fine Tuning"]
 velog_url: https://velog.io/@helloboy7917/Fine-Tuning%EC%97%90-%EB%8C%80%ED%95%B4-%EC%95%8C%EC%95%84%EB%B3%B4%EC%9E%90
 ---
 
+![](images/2026-12-06-Fine-Tuning%EC%97%90-%EB%8C%80%ED%95%B4-%EC%95%8C%EC%95%84%EB%B3%B4%EC%9E%90/1.png)
 이번에는 저번에 BERT에서 다뤘었던 파인튜닝에 대해 알아보도록 하자
 
 # 정의
